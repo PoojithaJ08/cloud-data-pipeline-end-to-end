@@ -1,0 +1,725 @@
+customer_id,name,sales_org,country,email,credit_limit
+C00002,Corelink Logistics 2,4000,DE,orders2@customer2.example,180000
+C00009,Global Distribution 9,4000,DE,orders9@customer9.example,190000
+C00011,Fairmont Foods Inc 11,4000,DE,orders11@customer11.example,375000
+C00025,Fairmont Distribution 25,4000,IN,orders25@customer25.example,315000
+C00028,Delta Hardware Co 28,4000,US,orders28@customer28.example,65000
+C00029,Corelink Foods Inc 29,4000,DE,orders29@customer29.example,380000
+C00031,Juniper Manufacturing 31,4000,CA,orders31@customer31.example,365000
+C00032,Everline Manufacturing 32,4000,US,orders32@customer32.example,125000
+C00039,Global Supply Co 39,4000,DE,orders39@customer39.example,350000
+C00040,Everline Foods Inc 40,4000,IN,orders40@customer40.example,35000
+C00056,Delta Supply Co 56,4000,IN,orders56@customer56.example,310000
+C00065,Alpine Trading 65,4000,GB,orders65@customer65.example,375000
+C00078,Juniper Foods Inc 78,4000,DE,orders78@customer78.example,140000
+C00082,Harbor Distribution 82,4000,DE,orders82@customer82.example,375000
+C00087,Corelink Trading 87,4000,IN,orders87@customer87.example,320000
+C00091,Harbor Manufacturing 91,4000,DE,orders91@customer91.example,130000
+C00096,Corelink Logistics 96,4000,GB,orders96@customer96.example,295000
+C00097,Juniper Manufacturing 97,4000,IN,orders97@customer97.example,90000
+C00098,Corelink Retail Group 98,4000,GB,orders98@customer98.example,30000
+C00114,Alpine Foods Inc 114,4000,DE,orders114@customer114.example,160000
+C00121,Fairmont Trading 121,4000,CA,orders121@customer121.example,170000
+C00129,Bayside Distribution 129,4000,GB,orders129@customer129.example,420000
+C00133,Everline Supply Co 133,4000,GB,orders133@customer133.example,70000
+C00139,Keystone Logistics 139,4000,GB,orders139@customer139.example,180000
+C00140,Harbor Retail Group 140,4000,DE,orders140@customer140.example,420000
+C00146,Lakeside Supply Co 146,4000,US,orders146@customer146.example,310000
+C00153,Delta Trading 153,4000,IN,orders153@customer153.example,190000
+C00154,Ironpeak Retail Group 154,4000,IN,orders154@customer154.example,60000
+C00155,Alpine Supply Co 155,4000,US,orders155@customer155.example,320000
+C00166,Keystone Distribution 166,4000,IN,orders166@customer166.example,500000
+C00171,Delta Foods Inc 171,4000,DE,orders171@customer171.example,235000
+C00180,Everline Supply Co 180,4000,DE,orders180@customer180.example,200000
+C00182,Corelink Supply Co 182,4000,DE,orders182@customer182.example,380000
+C00190,Ironpeak Hardware Co 190,4000,IN,orders190@customer190.example,225000
+C00191,Ironpeak Trading 191,4000,DE,orders191@customer191.example,250000
+C00195,Bayside Foods Inc 195,4000,DE,orders195@customer195.example,345000
+C00196,Harbor Logistics 196,4000,CA,orders196@customer196.example,285000
+C00197,Delta Manufacturing 197,4000,DE,orders197@customer197.example,400000
+C00207,Global Retail Group 207,4000,IN,orders207@customer207.example,125000
+C00208,Harbor Retail Group 208,4000,IN,orders208@customer208.example,300000
+C00210,Ironpeak Distribution 210,4000,US,orders210@customer210.example,400000
+C00213,Everline Hardware Co 213,4000,US,orders213@customer213.example,195000
+C00215,Bayside Logistics 215,4000,GB,orders215@customer215.example,360000
+C00229,Harbor Retail Group 229,4000,GB,orders229@customer229.example,330000
+C00230,Fairmont Hardware Co 230,4000,GB,orders230@customer230.example,250000
+C00235,Corelink Manufacturing 235,4000,US,orders235@customer235.example,195000
+C00257,Juniper Manufacturing 257,4000,DE,orders257@customer257.example,335000
+C00260,Ironpeak Retail Group 260,4000,US,orders260@customer260.example,140000
+C00263,Juniper Logistics 263,4000,IN,orders263@customer263.example,290000
+C00266,Alpine Manufacturing 266,4000,DE,orders266@customer266.example,100000
+C00272,Corelink Hardware Co 272,4000,IN,orders272@customer272.example,175000
+C00276,Ironpeak Logistics 276,4000,GB,orders276@customer276.example,305000
+C00277,Delta Logistics 277,4000,DE,orders277@customer277.example,170000
+C00281,Juniper Logistics 281,4000,GB,orders281@customer281.example,95000
+C00282,Harbor Hardware Co 282,4000,CA,orders282@customer282.example,230000
+C00290,Everline Trading 290,4000,IN,orders290@customer290.example,190000
+C00291,Everline Manufacturing 291,4000,GB,orders291@customer291.example,205000
+C00294,Bayside Manufacturing 294,4000,IN,orders294@customer294.example,40000
+C00300,Alpine Trading 300,4000,IN,orders300@customer300.example,405000
+C00301,Juniper Logistics 301,4000,DE,orders301@customer301.example,125000
+C00304,Juniper Retail Group 304,4000,GB,orders304@customer304.example,170000
+C00312,Delta Retail Group 312,4000,DE,orders312@customer312.example,65000
+C00317,Everline Foods Inc 317,4000,US,orders317@customer317.example,470000
+C00321,Keystone Trading 321,4000,IN,orders321@customer321.example,310000
+C00322,Delta Distribution 322,4000,IN,orders322@customer322.example,310000
+C00324,Keystone Hardware Co 324,4000,CA,orders324@customer324.example,420000
+C00325,Bayside Retail Group 325,4000,CA,orders325@customer325.example,230000
+C00336,Fairmont Hardware Co 336,4000,CA,orders336@customer336.example,290000
+C00337,Global Retail Group 337,4000,US,orders337@customer337.example,375000
+C00338,Fairmont Foods Inc 338,4000,DE,orders338@customer338.example,425000
+C00349,Harbor Distribution 349,4000,CA,orders349@customer349.example,345000
+C00350,Fairmont Trading 350,4000,DE,orders350@customer350.example,60000
+C00355,Delta Trading 355,4000,DE,orders355@customer355.example,260000
+C00357,Harbor Manufacturing 357,4000,IN,orders357@customer357.example,305000
+C00360,Harbor Manufacturing 360,4000,IN,orders360@customer360.example,35000
+C00363,Keystone Retail Group 363,4000,US,orders363@customer363.example,455000
+C00366,Delta Hardware Co 366,4000,CA,orders366@customer366.example,485000
+C00370,Everline Foods Inc 370,4000,CA,orders370@customer370.example,145000
+C00372,Everline Foods Inc 372,4000,IN,orders372@customer372.example,475000
+C00373,Bayside Supply Co 373,4000,GB,orders373@customer373.example,215000
+C00374,Lakeside Trading 374,4000,DE,orders374@customer374.example,130000
+C00377,Harbor Distribution 377,4000,GB,orders377@customer377.example,210000
+C00381,Lakeside Hardware Co 381,4000,US,orders381@customer381.example,290000
+C00385,Ironpeak Logistics 385,4000,US,orders385@customer385.example,325000
+C00389,Ironpeak Supply Co 389,4000,DE,orders389@customer389.example,160000
+C00394,Harbor Logistics 394,4000,DE,orders394@customer394.example,190000
+C00395,Alpine Hardware Co 395,4000,DE,orders395@customer395.example,25000
+C00396,Alpine Trading 396,4000,CA,orders396@customer396.example,100000
+C00401,Everline Trading 401,4000,IN,orders401@customer401.example,450000
+C00403,Corelink Retail Group 403,4000,IN,orders403@customer403.example,290000
+C00413,Alpine Logistics 413,4000,GB,orders413@customer413.example,225000
+C00414,Corelink Distribution 414,4000,DE,orders414@customer414.example,150000
+C00436,Delta Logistics 436,4000,CA,orders436@customer436.example,60000
+C00437,Juniper Trading 437,4000,US,orders437@customer437.example,120000
+C00449,Harbor Retail Group 449,4000,GB,orders449@customer449.example,75000
+C00450,Bayside Foods Inc 450,4000,DE,orders450@customer450.example,195000
+C00463,Everline Manufacturing 463,4000,CA,orders463@customer463.example,160000
+C00465,Global Logistics 465,4000,IN,orders465@customer465.example,465000
+C00471,Ironpeak Hardware Co 471,4000,DE,orders471@customer471.example,25000
+C00472,Everline Logistics 472,4000,IN,orders472@customer472.example,25000
+C00478,Delta Logistics 478,4000,DE,orders478@customer478.example,175000
+C00483,Ironpeak Supply Co 483,4000,GB,orders483@customer483.example,310000
+C00485,Lakeside Trading 485,4000,US,orders485@customer485.example,170000
+C00501,Lakeside Distribution 501,4000,GB,orders501@customer501.example,165000
+C00507,Bayside Logistics 507,4000,US,orders507@customer507.example,270000
+C00509,Ironpeak Manufacturing 509,4000,GB,orders509@customer509.example,325000
+C00514,Keystone Trading 514,4000,CA,orders514@customer514.example,500000
+C00520,Juniper Foods Inc 520,4000,IN,orders520@customer520.example,275000
+C00532,Juniper Hardware Co 532,4000,US,orders532@customer532.example,460000
+C00537,Juniper Trading 537,4000,US,orders537@customer537.example,400000
+C00538,Everline Distribution 538,4000,DE,orders538@customer538.example,130000
+C00539,Delta Hardware Co 539,4000,US,orders539@customer539.example,280000
+C00544,Global Distribution 544,4000,DE,orders544@customer544.example,35000
+C00547,Harbor Foods Inc 547,4000,CA,orders547@customer547.example,110000
+C00552,Keystone Hardware Co 552,4000,CA,orders552@customer552.example,285000
+C00564,Bayside Hardware Co 564,4000,CA,orders564@customer564.example,155000
+C00572,Harbor Retail Group 572,4000,GB,orders572@customer572.example,360000
+C00573,Juniper Foods Inc 573,4000,US,orders573@customer573.example,465000
+C00575,Corelink Retail Group 575,4000,DE,orders575@customer575.example,30000
+C00577,Juniper Hardware Co 577,4000,US,orders577@customer577.example,260000
+C00581,Bayside Distribution 581,4000,GB,orders581@customer581.example,350000
+C00589,Fairmont Foods Inc 589,4000,US,orders589@customer589.example,320000
+C00593,Delta Retail Group 593,4000,IN,orders593@customer593.example,265000
+C00596,Global Trading 596,4000,US,orders596@customer596.example,145000
+C00602,Delta Supply Co 602,4000,CA,orders602@customer602.example,300000
+C00604,Delta Supply Co 604,4000,IN,orders604@customer604.example,350000
+C00606,Delta Trading 606,4000,DE,orders606@customer606.example,245000
+C00608,Alpine Retail Group 608,4000,DE,orders608@customer608.example,410000
+C00611,Global Retail Group 611,4000,CA,orders611@customer611.example,395000
+C00616,Ironpeak Manufacturing 616,4000,DE,orders616@customer616.example,435000
+C00619,Everline Manufacturing 619,4000,GB,orders619@customer619.example,210000
+C00623,Harbor Supply Co 623,4000,US,orders623@customer623.example,255000
+C00624,Alpine Retail Group 624,4000,DE,orders624@customer624.example,135000
+C00625,Fairmont Trading 625,4000,DE,orders625@customer625.example,190000
+C00627,Ironpeak Manufacturing 627,4000,US,orders627@customer627.example,80000
+C00632,Alpine Retail Group 632,4000,US,orders632@customer632.example,260000
+C00639,Fairmont Hardware Co 639,4000,CA,orders639@customer639.example,490000
+C00642,Ironpeak Supply Co 642,4000,CA,orders642@customer642.example,195000
+C00643,Juniper Hardware Co 643,4000,IN,orders643@customer643.example,180000
+C00649,Ironpeak Hardware Co 649,4000,CA,orders649@customer649.example,475000
+C00650,Fairmont Distribution 650,4000,IN,orders650@customer650.example,285000
+C00652,Delta Logistics 652,4000,GB,orders652@customer652.example,245000
+C00653,Ironpeak Logistics 653,4000,US,orders653@customer653.example,70000
+C00657,Keystone Retail Group 657,4000,GB,orders657@customer657.example,380000
+C00662,Lakeside Foods Inc 662,4000,DE,orders662@customer662.example,270000
+C00666,Juniper Logistics 666,4000,IN,orders666@customer666.example,65000
+C00667,Everline Retail Group 667,4000,CA,orders667@customer667.example,285000
+C00671,Juniper Logistics 671,4000,IN,orders671@customer671.example,400000
+C00679,Juniper Hardware Co 679,4000,IN,orders679@customer679.example,180000
+C00681,Harbor Foods Inc 681,4000,US,orders681@customer681.example,120000
+C00682,Juniper Trading 682,4000,IN,orders682@customer682.example,375000
+C00683,Keystone Manufacturing 683,4000,US,orders683@customer683.example,65000
+C00684,Lakeside Trading 684,4000,IN,orders684@customer684.example,470000
+C00686,Fairmont Hardware Co 686,4000,GB,orders686@customer686.example,330000
+C00687,Global Distribution 687,4000,GB,orders687@customer687.example,115000
+C00689,Keystone Retail Group 689,4000,CA,orders689@customer689.example,450000
+C00692,Everline Hardware Co 692,4000,DE,orders692@customer692.example,310000
+C00696,Lakeside Retail Group 696,4000,CA,orders696@customer696.example,145000
+C00698,Ironpeak Hardware Co 698,4000,CA,orders698@customer698.example,260000
+C00701,Juniper Supply Co 701,4000,IN,orders701@customer701.example,145000
+C00702,Lakeside Distribution 702,4000,US,orders702@customer702.example,490000
+C00706,Global Hardware Co 706,4000,GB,orders706@customer706.example,20000
+C00713,Delta Foods Inc 713,4000,GB,orders713@customer713.example,60000
+C00731,Everline Distribution 731,4000,US,orders731@customer731.example,55000
+C00732,Lakeside Manufacturing 732,4000,CA,orders732@customer732.example,455000
+C00751,Ironpeak Manufacturing 751,4000,DE,orders751@customer751.example,395000
+C00754,Global Foods Inc 754,4000,IN,orders754@customer754.example,280000
+C00759,Juniper Retail Group 759,4000,US,orders759@customer759.example,190000
+C00761,Global Retail Group 761,4000,CA,orders761@customer761.example,120000
+C00762,Fairmont Retail Group 762,4000,CA,orders762@customer762.example,20000
+C00766,Corelink Distribution 766,4000,CA,orders766@customer766.example,385000
+C00768,Corelink Hardware Co 768,4000,US,orders768@customer768.example,485000
+C00771,Ironpeak Trading 771,4000,GB,orders771@customer771.example,490000
+C00772,Lakeside Manufacturing 772,4000,DE,orders772@customer772.example,310000
+C00774,Harbor Manufacturing 774,4000,DE,orders774@customer774.example,45000
+C00778,Global Foods Inc 778,4000,US,orders778@customer778.example,450000
+C00781,Global Foods Inc 781,4000,US,orders781@customer781.example,290000
+C00789,Lakeside Manufacturing 789,4000,US,orders789@customer789.example,380000
+C00794,Harbor Supply Co 794,4000,CA,orders794@customer794.example,40000
+C00800,Fairmont Hardware Co 800,4000,DE,orders800@customer800.example,195000
+C00801,Ironpeak Manufacturing 801,4000,GB,orders801@customer801.example,80000
+C00804,Harbor Retail Group 804,4000,US,orders804@customer804.example,385000
+C00818,Bayside Foods Inc 818,4000,DE,orders818@customer818.example,140000
+C00820,Lakeside Logistics 820,4000,DE,orders820@customer820.example,175000
+C00822,Ironpeak Trading 822,4000,DE,orders822@customer822.example,375000
+C00823,Delta Distribution 823,4000,IN,orders823@customer823.example,125000
+C00824,Keystone Trading 824,4000,GB,orders824@customer824.example,285000
+C00826,Lakeside Foods Inc 826,4000,DE,orders826@customer826.example,340000
+C00828,Lakeside Hardware Co 828,4000,GB,orders828@customer828.example,30000
+C00832,Global Logistics 832,4000,US,orders832@customer832.example,370000
+C00835,Global Foods Inc 835,4000,GB,orders835@customer835.example,405000
+C00839,Lakeside Retail Group 839,4000,US,orders839@customer839.example,170000
+C00840,Ironpeak Logistics 840,4000,GB,orders840@customer840.example,100000
+C00841,Alpine Manufacturing 841,4000,DE,orders841@customer841.example,400000
+C00842,Everline Foods Inc 842,4000,CA,orders842@customer842.example,405000
+C00845,Everline Distribution 845,4000,DE,orders845@customer845.example,485000
+C00860,Juniper Manufacturing 860,4000,GB,orders860@customer860.example,360000
+C00867,Delta Manufacturing 867,4000,DE,orders867@customer867.example,150000
+C00873,Global Manufacturing 873,4000,US,orders873@customer873.example,320000
+C00878,Bayside Retail Group 878,4000,IN,orders878@customer878.example,360000
+C00881,Alpine Distribution 881,4000,IN,orders881@customer881.example,30000
+C00883,Keystone Retail Group 883,4000,IN,orders883@customer883.example,385000
+C00884,Juniper Manufacturing 884,4000,GB,orders884@customer884.example,135000
+C00889,Keystone Hardware Co 889,4000,CA,orders889@customer889.example,75000
+C00890,Fairmont Foods Inc 890,4000,CA,orders890@customer890.example,205000
+C00892,Fairmont Trading 892,4000,DE,orders892@customer892.example,345000
+C00898,Lakeside Supply Co 898,4000,GB,orders898@customer898.example,45000
+C00899,Everline Retail Group 899,4000,GB,orders899@customer899.example,215000
+C00900,Corelink Foods Inc 900,4000,CA,orders900@customer900.example,175000
+C00905,Lakeside Manufacturing 905,4000,DE,orders905@customer905.example,455000
+C00906,Harbor Distribution 906,4000,IN,orders906@customer906.example,195000
+C00912,Harbor Manufacturing 912,4000,CA,orders912@customer912.example,165000
+C00914,Alpine Distribution 914,4000,CA,orders914@customer914.example,180000
+C00919,Alpine Retail Group 919,4000,IN,orders919@customer919.example,340000
+C00920,Juniper Logistics 920,4000,IN,orders920@customer920.example,355000
+C00921,Ironpeak Trading 921,4000,CA,orders921@customer921.example,460000
+C00925,Harbor Foods Inc 925,4000,IN,orders925@customer925.example,420000
+C00929,Keystone Retail Group 929,4000,IN,orders929@customer929.example,420000
+C00930,Everline Hardware Co 930,4000,DE,orders930@customer930.example,125000
+C00934,Keystone Supply Co 934,4000,DE,orders934@customer934.example,340000
+C00938,Ironpeak Supply Co 938,4000,US,orders938@customer938.example,365000
+C00939,Alpine Supply Co 939,4000,CA,orders939@customer939.example,260000
+C00941,Fairmont Foods Inc 941,4000,GB,orders941@customer941.example,415000
+C00943,Delta Retail Group 943,4000,US,orders943@customer943.example,250000
+C00944,Global Retail Group 944,4000,IN,orders944@customer944.example,250000
+C00947,Ironpeak Foods Inc 947,4000,DE,orders947@customer947.example,265000
+C00949,Fairmont Logistics 949,4000,DE,orders949@customer949.example,10000
+C00952,Everline Logistics 952,4000,CA,orders952@customer952.example,55000
+C00954,Everline Supply Co 954,4000,US,orders954@customer954.example,140000
+C00956,Corelink Manufacturing 956,4000,CA,orders956@customer956.example,225000
+C00959,Keystone Distribution 959,4000,IN,orders959@customer959.example,370000
+C00961,Bayside Hardware Co 961,4000,GB,orders961@customer961.example,225000
+C00974,Ironpeak Trading 974,4000,GB,orders974@customer974.example,480000
+C00975,Bayside Manufacturing 975,4000,GB,orders975@customer975.example,180000
+C00976,Everline Manufacturing 976,4000,CA,orders976@customer976.example,340000
+C00978,Delta Trading 978,4000,IN,orders978@customer978.example,10000
+C00980,Delta Foods Inc 980,4000,GB,orders980@customer980.example,460000
+C00981,Corelink Hardware Co 981,4000,GB,orders981@customer981.example,490000
+C00984,Delta Supply Co 984,4000,CA,orders984@customer984.example,45000
+C00991,Fairmont Manufacturing 991,4000,GB,orders991@customer991.example,75000
+C01019,Lakeside Distribution 1019,4000,DE,orders1019@customer1019.example,290000
+C01020,Everline Manufacturing 1020,4000,US,orders1020@customer1020.example,400000
+C01022,Corelink Trading 1022,4000,CA,orders1022@customer1022.example,310000
+C01023,Ironpeak Supply Co 1023,4000,US,orders1023@customer1023.example,210000
+C01026,Fairmont Distribution 1026,4000,CA,orders1026@customer1026.example,175000
+C01032,Harbor Hardware Co 1032,4000,DE,orders1032@customer1032.example,215000
+C01037,Ironpeak Manufacturing 1037,4000,CA,orders1037@customer1037.example,375000
+C01043,Delta Trading 1043,4000,CA,orders1043@customer1043.example,340000
+C01044,Ironpeak Supply Co 1044,4000,GB,orders1044@customer1044.example,180000
+C01046,Lakeside Distribution 1046,4000,IN,orders1046@customer1046.example,155000
+C01049,Juniper Retail Group 1049,4000,DE,orders1049@customer1049.example,420000
+C01056,Lakeside Hardware Co 1056,4000,GB,orders1056@customer1056.example,485000
+C01057,Fairmont Manufacturing 1057,4000,CA,orders1057@customer1057.example,290000
+C01059,Lakeside Distribution 1059,4000,DE,orders1059@customer1059.example,35000
+C01066,Everline Distribution 1066,4000,GB,orders1066@customer1066.example,415000
+C01067,Delta Logistics 1067,4000,US,orders1067@customer1067.example,465000
+C01068,Juniper Supply Co 1068,4000,DE,orders1068@customer1068.example,335000
+C01071,Ironpeak Logistics 1071,4000,DE,orders1071@customer1071.example,130000
+C01075,Lakeside Logistics 1075,4000,GB,orders1075@customer1075.example,225000
+C01076,Fairmont Trading 1076,4000,IN,orders1076@customer1076.example,80000
+C01084,Harbor Supply Co 1084,4000,US,orders1084@customer1084.example,95000
+C01086,Corelink Foods Inc 1086,4000,US,orders1086@customer1086.example,145000
+C01087,Delta Foods Inc 1087,4000,CA,orders1087@customer1087.example,390000
+C01095,Global Trading 1095,4000,IN,orders1095@customer1095.example,55000
+C01099,Keystone Hardware Co 1099,4000,CA,orders1099@customer1099.example,190000
+C01100,Everline Retail Group 1100,4000,GB,orders1100@customer1100.example,100000
+C01114,Harbor Foods Inc 1114,4000,DE,orders1114@customer1114.example,395000
+C01119,Harbor Logistics 1119,4000,GB,orders1119@customer1119.example,250000
+C01121,Alpine Manufacturing 1121,4000,US,orders1121@customer1121.example,60000
+C01128,Keystone Logistics 1128,4000,CA,orders1128@customer1128.example,205000
+C01139,Bayside Trading 1139,4000,US,orders1139@customer1139.example,115000
+C01140,Harbor Hardware Co 1140,4000,GB,orders1140@customer1140.example,140000
+C01153,Bayside Logistics 1153,4000,CA,orders1153@customer1153.example,10000
+C01160,Ironpeak Retail Group 1160,4000,IN,orders1160@customer1160.example,445000
+C01166,Corelink Trading 1166,4000,IN,orders1166@customer1166.example,150000
+C01175,Keystone Distribution 1175,4000,DE,orders1175@customer1175.example,310000
+C01178,Alpine Manufacturing 1178,4000,DE,orders1178@customer1178.example,240000
+C01179,Juniper Distribution 1179,4000,IN,orders1179@customer1179.example,425000
+C01180,Ironpeak Distribution 1180,4000,US,orders1180@customer1180.example,120000
+C01186,Harbor Foods Inc 1186,4000,IN,orders1186@customer1186.example,340000
+C01188,Lakeside Hardware Co 1188,4000,DE,orders1188@customer1188.example,160000
+C01192,Corelink Trading 1192,4000,GB,orders1192@customer1192.example,380000
+C01193,Bayside Supply Co 1193,4000,CA,orders1193@customer1193.example,465000
+C01204,Lakeside Distribution 1204,4000,DE,orders1204@customer1204.example,195000
+C01213,Global Hardware Co 1213,4000,DE,orders1213@customer1213.example,25000
+C01216,Alpine Foods Inc 1216,4000,IN,orders1216@customer1216.example,100000
+C01223,Fairmont Retail Group 1223,4000,US,orders1223@customer1223.example,305000
+C01226,Fairmont Trading 1226,4000,IN,orders1226@customer1226.example,60000
+C01235,Ironpeak Retail Group 1235,4000,CA,orders1235@customer1235.example,105000
+C01238,Bayside Logistics 1238,4000,US,orders1238@customer1238.example,340000
+C01241,Fairmont Hardware Co 1241,4000,US,orders1241@customer1241.example,385000
+C01242,Fairmont Trading 1242,4000,GB,orders1242@customer1242.example,95000
+C01243,Lakeside Retail Group 1243,4000,US,orders1243@customer1243.example,405000
+C01248,Lakeside Trading 1248,4000,US,orders1248@customer1248.example,290000
+C01250,Ironpeak Supply Co 1250,4000,US,orders1250@customer1250.example,170000
+C01252,Keystone Retail Group 1252,4000,IN,orders1252@customer1252.example,285000
+C01255,Juniper Distribution 1255,4000,CA,orders1255@customer1255.example,180000
+C01257,Keystone Manufacturing 1257,4000,US,orders1257@customer1257.example,65000
+C01265,Bayside Distribution 1265,4000,US,orders1265@customer1265.example,440000
+C01266,Alpine Foods Inc 1266,4000,GB,orders1266@customer1266.example,320000
+C01267,Alpine Distribution 1267,4000,CA,orders1267@customer1267.example,255000
+C01271,Fairmont Foods Inc 1271,4000,CA,orders1271@customer1271.example,345000
+C01275,Harbor Foods Inc 1275,4000,IN,orders1275@customer1275.example,265000
+C01278,Juniper Retail Group 1278,4000,CA,orders1278@customer1278.example,120000
+C01286,Lakeside Trading 1286,4000,US,orders1286@customer1286.example,485000
+C01287,Delta Retail Group 1287,4000,US,orders1287@customer1287.example,165000
+C01288,Lakeside Foods Inc 1288,4000,GB,orders1288@customer1288.example,270000
+C01290,Juniper Hardware Co 1290,4000,US,orders1290@customer1290.example,475000
+C01293,Bayside Distribution 1293,4000,IN,orders1293@customer1293.example,250000
+C01299,Ironpeak Manufacturing 1299,4000,GB,orders1299@customer1299.example,430000
+C01301,Delta Foods Inc 1301,4000,DE,orders1301@customer1301.example,135000
+C01303,Keystone Retail Group 1303,4000,CA,orders1303@customer1303.example,150000
+C01305,Ironpeak Hardware Co 1305,4000,IN,orders1305@customer1305.example,115000
+C01319,Fairmont Supply Co 1319,4000,CA,orders1319@customer1319.example,210000
+C01325,Lakeside Manufacturing 1325,4000,DE,orders1325@customer1325.example,80000
+C01327,Keystone Manufacturing 1327,4000,US,orders1327@customer1327.example,300000
+C01330,Ironpeak Manufacturing 1330,4000,IN,orders1330@customer1330.example,160000
+C01333,Keystone Retail Group 1333,4000,US,orders1333@customer1333.example,160000
+C01335,Bayside Manufacturing 1335,4000,GB,orders1335@customer1335.example,180000
+C01346,Alpine Supply Co 1346,4000,US,orders1346@customer1346.example,105000
+C01347,Fairmont Distribution 1347,4000,DE,orders1347@customer1347.example,70000
+C01361,Juniper Retail Group 1361,4000,GB,orders1361@customer1361.example,430000
+C01363,Alpine Retail Group 1363,4000,GB,orders1363@customer1363.example,355000
+C01365,Global Retail Group 1365,4000,US,orders1365@customer1365.example,255000
+C01368,Ironpeak Retail Group 1368,4000,IN,orders1368@customer1368.example,370000
+C01371,Fairmont Distribution 1371,4000,IN,orders1371@customer1371.example,265000
+C01374,Bayside Foods Inc 1374,4000,IN,orders1374@customer1374.example,245000
+C01380,Global Foods Inc 1380,4000,IN,orders1380@customer1380.example,105000
+C01382,Delta Logistics 1382,4000,IN,orders1382@customer1382.example,125000
+C01383,Fairmont Retail Group 1383,4000,GB,orders1383@customer1383.example,440000
+C01389,Everline Hardware Co 1389,4000,US,orders1389@customer1389.example,75000
+C01399,Juniper Hardware Co 1399,4000,GB,orders1399@customer1399.example,375000
+C01416,Everline Foods Inc 1416,4000,IN,orders1416@customer1416.example,370000
+C01418,Corelink Trading 1418,4000,IN,orders1418@customer1418.example,45000
+C01419,Ironpeak Manufacturing 1419,4000,GB,orders1419@customer1419.example,395000
+C01420,Corelink Supply Co 1420,4000,GB,orders1420@customer1420.example,300000
+C01425,Corelink Foods Inc 1425,4000,GB,orders1425@customer1425.example,320000
+C01427,Juniper Logistics 1427,4000,US,orders1427@customer1427.example,55000
+C01434,Corelink Logistics 1434,4000,GB,orders1434@customer1434.example,370000
+C01436,Corelink Hardware Co 1436,4000,IN,orders1436@customer1436.example,460000
+C01451,Alpine Distribution 1451,4000,CA,orders1451@customer1451.example,360000
+C01458,Lakeside Supply Co 1458,4000,IN,orders1458@customer1458.example,485000
+C01460,Delta Foods Inc 1460,4000,US,orders1460@customer1460.example,100000
+C01464,Delta Supply Co 1464,4000,GB,orders1464@customer1464.example,330000
+C01466,Harbor Manufacturing 1466,4000,DE,orders1466@customer1466.example,435000
+C01467,Harbor Retail Group 1467,4000,CA,orders1467@customer1467.example,215000
+C01470,Bayside Retail Group 1470,4000,DE,orders1470@customer1470.example,385000
+C01481,Everline Hardware Co 1481,4000,DE,orders1481@customer1481.example,80000
+C01483,Harbor Retail Group 1483,4000,GB,orders1483@customer1483.example,335000
+C01489,Juniper Supply Co 1489,4000,US,orders1489@customer1489.example,15000
+C01492,Delta Supply Co 1492,4000,US,orders1492@customer1492.example,360000
+C01500,Corelink Logistics 1500,4000,GB,orders1500@customer1500.example,440000
+C01506,Delta Foods Inc 1506,4000,GB,orders1506@customer1506.example,470000
+C01507,Harbor Distribution 1507,4000,IN,orders1507@customer1507.example,155000
+C01513,Everline Logistics 1513,4000,US,orders1513@customer1513.example,175000
+C01516,Alpine Supply Co 1516,4000,US,orders1516@customer1516.example,375000
+C01522,Fairmont Hardware Co 1522,4000,IN,orders1522@customer1522.example,60000
+C01525,Delta Manufacturing 1525,4000,DE,orders1525@customer1525.example,265000
+C01531,Alpine Hardware Co 1531,4000,IN,orders1531@customer1531.example,455000
+C01532,Everline Trading 1532,4000,US,orders1532@customer1532.example,290000
+C01535,Ironpeak Supply Co 1535,4000,US,orders1535@customer1535.example,90000
+C01554,Bayside Supply Co 1554,4000,IN,orders1554@customer1554.example,475000
+C01562,Lakeside Retail Group 1562,4000,GB,orders1562@customer1562.example,340000
+C01566,Delta Foods Inc 1566,4000,DE,orders1566@customer1566.example,90000
+C01568,Fairmont Logistics 1568,4000,CA,orders1568@customer1568.example,145000
+C01572,Delta Logistics 1572,4000,IN,orders1572@customer1572.example,495000
+C01574,Ironpeak Manufacturing 1574,4000,DE,orders1574@customer1574.example,25000
+C01585,Delta Manufacturing 1585,4000,GB,orders1585@customer1585.example,350000
+C01586,Fairmont Trading 1586,4000,DE,orders1586@customer1586.example,435000
+C01593,Ironpeak Trading 1593,4000,IN,orders1593@customer1593.example,335000
+C01596,Everline Retail Group 1596,4000,GB,orders1596@customer1596.example,265000
+C01599,Lakeside Supply Co 1599,4000,IN,orders1599@customer1599.example,170000
+C01602,Bayside Hardware Co 1602,4000,IN,orders1602@customer1602.example,275000
+C01603,Corelink Supply Co 1603,4000,US,orders1603@customer1603.example,375000
+C01606,Everline Retail Group 1606,4000,CA,orders1606@customer1606.example,105000
+C01613,Ironpeak Foods Inc 1613,4000,CA,orders1613@customer1613.example,115000
+C01617,Lakeside Manufacturing 1617,4000,DE,orders1617@customer1617.example,300000
+C01618,Juniper Supply Co 1618,4000,US,orders1618@customer1618.example,125000
+C01619,Harbor Manufacturing 1619,4000,DE,orders1619@customer1619.example,355000
+C01621,Bayside Retail Group 1621,4000,US,orders1621@customer1621.example,330000
+C01625,Keystone Hardware Co 1625,4000,US,orders1625@customer1625.example,110000
+C01626,Juniper Hardware Co 1626,4000,DE,orders1626@customer1626.example,55000
+C01629,Lakeside Distribution 1629,4000,GB,orders1629@customer1629.example,80000
+C01630,Alpine Trading 1630,4000,GB,orders1630@customer1630.example,445000
+C01631,Corelink Manufacturing 1631,4000,DE,orders1631@customer1631.example,300000
+C01642,Lakeside Supply Co 1642,4000,DE,orders1642@customer1642.example,425000
+C01644,Alpine Trading 1644,4000,US,orders1644@customer1644.example,70000
+C01645,Alpine Supply Co 1645,4000,GB,orders1645@customer1645.example,185000
+C01646,Lakeside Foods Inc 1646,4000,GB,orders1646@customer1646.example,130000
+C01656,Harbor Foods Inc 1656,4000,CA,orders1656@customer1656.example,350000
+C01657,Everline Retail Group 1657,4000,US,orders1657@customer1657.example,315000
+C01659,Juniper Foods Inc 1659,4000,CA,orders1659@customer1659.example,75000
+C01660,Lakeside Distribution 1660,4000,US,orders1660@customer1660.example,85000
+C01664,Alpine Retail Group 1664,4000,GB,orders1664@customer1664.example,155000
+C01668,Fairmont Hardware Co 1668,4000,US,orders1668@customer1668.example,400000
+C01676,Lakeside Logistics 1676,4000,GB,orders1676@customer1676.example,410000
+C01683,Lakeside Manufacturing 1683,4000,GB,orders1683@customer1683.example,195000
+C01686,Harbor Trading 1686,4000,DE,orders1686@customer1686.example,260000
+C01695,Delta Manufacturing 1695,4000,GB,orders1695@customer1695.example,435000
+C01697,Harbor Trading 1697,4000,CA,orders1697@customer1697.example,230000
+C01699,Everline Logistics 1699,4000,DE,orders1699@customer1699.example,20000
+C01713,Lakeside Retail Group 1713,4000,US,orders1713@customer1713.example,70000
+C01715,Corelink Trading 1715,4000,CA,orders1715@customer1715.example,90000
+C01716,Juniper Retail Group 1716,4000,IN,orders1716@customer1716.example,270000
+C01718,Bayside Logistics 1718,4000,US,orders1718@customer1718.example,15000
+C01722,Fairmont Manufacturing 1722,4000,GB,orders1722@customer1722.example,250000
+C01724,Alpine Distribution 1724,4000,US,orders1724@customer1724.example,400000
+C01726,Juniper Manufacturing 1726,4000,US,orders1726@customer1726.example,105000
+C01731,Fairmont Supply Co 1731,4000,US,orders1731@customer1731.example,455000
+C01744,Ironpeak Foods Inc 1744,4000,DE,orders1744@customer1744.example,250000
+C01752,Global Hardware Co 1752,4000,DE,orders1752@customer1752.example,215000
+C01755,Ironpeak Hardware Co 1755,4000,GB,orders1755@customer1755.example,295000
+C01757,Alpine Manufacturing 1757,4000,GB,orders1757@customer1757.example,70000
+C01760,Delta Hardware Co 1760,4000,CA,orders1760@customer1760.example,225000
+C01772,Lakeside Distribution 1772,4000,GB,orders1772@customer1772.example,485000
+C01774,Harbor Distribution 1774,4000,IN,orders1774@customer1774.example,420000
+C01776,Alpine Manufacturing 1776,4000,DE,orders1776@customer1776.example,415000
+C01783,Corelink Trading 1783,4000,IN,orders1783@customer1783.example,330000
+C01787,Alpine Manufacturing 1787,4000,DE,orders1787@customer1787.example,495000
+C01790,Everline Distribution 1790,4000,DE,orders1790@customer1790.example,225000
+C01791,Bayside Logistics 1791,4000,US,orders1791@customer1791.example,455000
+C01792,Ironpeak Retail Group 1792,4000,US,orders1792@customer1792.example,325000
+C01793,Corelink Foods Inc 1793,4000,US,orders1793@customer1793.example,40000
+C01795,Bayside Trading 1795,4000,CA,orders1795@customer1795.example,275000
+C01800,Everline Hardware Co 1800,4000,CA,orders1800@customer1800.example,290000
+C01804,Corelink Foods Inc 1804,4000,DE,orders1804@customer1804.example,90000
+C01808,Bayside Logistics 1808,4000,GB,orders1808@customer1808.example,35000
+C01812,Bayside Hardware Co 1812,4000,CA,orders1812@customer1812.example,465000
+C01830,Keystone Hardware Co 1830,4000,GB,orders1830@customer1830.example,75000
+C01835,Ironpeak Supply Co 1835,4000,IN,orders1835@customer1835.example,85000
+C01843,Juniper Manufacturing 1843,4000,US,orders1843@customer1843.example,275000
+C01847,Harbor Trading 1847,4000,US,orders1847@customer1847.example,165000
+C01850,Bayside Distribution 1850,4000,GB,orders1850@customer1850.example,95000
+C01869,Lakeside Supply Co 1869,4000,DE,orders1869@customer1869.example,80000
+C01871,Alpine Trading 1871,4000,IN,orders1871@customer1871.example,225000
+C01873,Keystone Supply Co 1873,4000,US,orders1873@customer1873.example,35000
+C01877,Delta Retail Group 1877,4000,IN,orders1877@customer1877.example,40000
+C01878,Bayside Hardware Co 1878,4000,DE,orders1878@customer1878.example,70000
+C01885,Global Logistics 1885,4000,IN,orders1885@customer1885.example,150000
+C01896,Lakeside Manufacturing 1896,4000,DE,orders1896@customer1896.example,65000
+C01897,Delta Trading 1897,4000,IN,orders1897@customer1897.example,235000
+C01901,Ironpeak Logistics 1901,4000,CA,orders1901@customer1901.example,110000
+C01903,Ironpeak Distribution 1903,4000,IN,orders1903@customer1903.example,215000
+C01904,Bayside Trading 1904,4000,IN,orders1904@customer1904.example,235000
+C01907,Ironpeak Trading 1907,4000,DE,orders1907@customer1907.example,415000
+C01909,Juniper Hardware Co 1909,4000,US,orders1909@customer1909.example,260000
+C01912,Everline Foods Inc 1912,4000,IN,orders1912@customer1912.example,340000
+C01920,Delta Distribution 1920,4000,IN,orders1920@customer1920.example,440000
+C01929,Bayside Supply Co 1929,4000,GB,orders1929@customer1929.example,215000
+C01936,Harbor Hardware Co 1936,4000,CA,orders1936@customer1936.example,180000
+C01938,Bayside Hardware Co 1938,4000,DE,orders1938@customer1938.example,80000
+C01940,Keystone Supply Co 1940,4000,GB,orders1940@customer1940.example,410000
+C01943,Everline Distribution 1943,4000,US,orders1943@customer1943.example,70000
+C01954,Fairmont Foods Inc 1954,4000,US,orders1954@customer1954.example,190000
+C01958,Ironpeak Foods Inc 1958,4000,US,orders1958@customer1958.example,215000
+C01959,Juniper Retail Group 1959,4000,DE,orders1959@customer1959.example,60000
+C01961,Global Hardware Co 1961,4000,CA,orders1961@customer1961.example,30000
+C01964,Bayside Foods Inc 1964,4000,DE,orders1964@customer1964.example,320000
+C01966,Alpine Trading 1966,4000,US,orders1966@customer1966.example,125000
+C01970,Keystone Logistics 1970,4000,GB,orders1970@customer1970.example,420000
+C01972,Ironpeak Manufacturing 1972,4000,DE,orders1972@customer1972.example,395000
+C01980,Keystone Logistics 1980,4000,GB,orders1980@customer1980.example,315000
+C01986,Corelink Foods Inc 1986,4000,IN,orders1986@customer1986.example,480000
+C01991,Alpine Supply Co 1991,4000,IN,orders1991@customer1991.example,50000
+C01992,Ironpeak Retail Group 1992,4000,US,orders1992@customer1992.example,80000
+C01993,Bayside Distribution 1993,4000,IN,orders1993@customer1993.example,90000
+C01995,Lakeside Hardware Co 1995,4000,CA,orders1995@customer1995.example,465000
+C01996,Ironpeak Trading 1996,4000,DE,orders1996@customer1996.example,330000
+C01999,Ironpeak Hardware Co 1999,4000,DE,orders1999@customer1999.example,310000
+C02000,Everline Foods Inc 2000,4000,CA,orders2000@customer2000.example,460000
+C02002,Alpine Hardware Co 2002,4000,CA,orders2002@customer2002.example,310000
+C02005,Everline Logistics 2005,4000,IN,orders2005@customer2005.example,350000
+C02008,Global Distribution 2008,4000,US,orders2008@customer2008.example,385000
+C02010,Global Manufacturing 2010,4000,IN,orders2010@customer2010.example,370000
+C02011,Alpine Hardware Co 2011,4000,IN,orders2011@customer2011.example,430000
+C02012,Bayside Logistics 2012,4000,US,orders2012@customer2012.example,235000
+C02013,Lakeside Supply Co 2013,4000,CA,orders2013@customer2013.example,100000
+C02015,Everline Hardware Co 2015,4000,GB,orders2015@customer2015.example,330000
+C02018,Lakeside Hardware Co 2018,4000,US,orders2018@customer2018.example,145000
+C02027,Keystone Retail Group 2027,4000,DE,orders2027@customer2027.example,395000
+C02032,Global Supply Co 2032,4000,GB,orders2032@customer2032.example,90000
+C02035,Alpine Retail Group 2035,4000,IN,orders2035@customer2035.example,245000
+C02036,Bayside Trading 2036,4000,CA,orders2036@customer2036.example,60000
+C02037,Keystone Hardware Co 2037,4000,GB,orders2037@customer2037.example,140000
+C02072,Alpine Trading 2072,4000,IN,orders2072@customer2072.example,260000
+C02073,Ironpeak Trading 2073,4000,US,orders2073@customer2073.example,405000
+C02074,Harbor Manufacturing 2074,4000,CA,orders2074@customer2074.example,150000
+C02076,Lakeside Manufacturing 2076,4000,CA,orders2076@customer2076.example,340000
+C02079,Fairmont Hardware Co 2079,4000,DE,orders2079@customer2079.example,295000
+C02087,Global Manufacturing 2087,4000,CA,orders2087@customer2087.example,185000
+C02103,Global Distribution 2103,4000,DE,orders2103@customer2103.example,305000
+C02104,Delta Foods Inc 2104,4000,CA,orders2104@customer2104.example,145000
+C02111,Everline Distribution 2111,4000,CA,orders2111@customer2111.example,110000
+C02116,Harbor Trading 2116,4000,GB,orders2116@customer2116.example,200000
+C02119,Juniper Logistics 2119,4000,CA,orders2119@customer2119.example,115000
+C02125,Juniper Manufacturing 2125,4000,CA,orders2125@customer2125.example,100000
+C02126,Corelink Manufacturing 2126,4000,DE,orders2126@customer2126.example,55000
+C02130,Global Trading 2130,4000,DE,orders2130@customer2130.example,180000
+C02132,Fairmont Logistics 2132,4000,US,orders2132@customer2132.example,65000
+C02133,Everline Retail Group 2133,4000,IN,orders2133@customer2133.example,490000
+C02135,Alpine Supply Co 2135,4000,GB,orders2135@customer2135.example,495000
+C02140,Bayside Foods Inc 2140,4000,DE,orders2140@customer2140.example,20000
+C02142,Global Manufacturing 2142,4000,GB,orders2142@customer2142.example,380000
+C02143,Harbor Trading 2143,4000,GB,orders2143@customer2143.example,75000
+C02144,Corelink Distribution 2144,4000,DE,orders2144@customer2144.example,180000
+C02145,Corelink Distribution 2145,4000,DE,orders2145@customer2145.example,415000
+C02149,Everline Foods Inc 2149,4000,CA,orders2149@customer2149.example,315000
+C02152,Global Trading 2152,4000,IN,orders2152@customer2152.example,70000
+C02160,Alpine Foods Inc 2160,4000,IN,orders2160@customer2160.example,425000
+C02165,Juniper Foods Inc 2165,4000,GB,orders2165@customer2165.example,345000
+C02183,Keystone Supply Co 2183,4000,GB,orders2183@customer2183.example,450000
+C02184,Bayside Retail Group 2184,4000,IN,orders2184@customer2184.example,105000
+C02189,Fairmont Manufacturing 2189,4000,US,orders2189@customer2189.example,205000
+C02191,Ironpeak Manufacturing 2191,4000,DE,orders2191@customer2191.example,385000
+C02192,Corelink Supply Co 2192,4000,IN,orders2192@customer2192.example,430000
+C02193,Everline Manufacturing 2193,4000,GB,orders2193@customer2193.example,135000
+C02199,Juniper Distribution 2199,4000,DE,orders2199@customer2199.example,375000
+C02206,Alpine Manufacturing 2206,4000,GB,orders2206@customer2206.example,410000
+C02208,Keystone Logistics 2208,4000,US,orders2208@customer2208.example,485000
+C02209,Fairmont Distribution 2209,4000,US,orders2209@customer2209.example,150000
+C02211,Juniper Manufacturing 2211,4000,US,orders2211@customer2211.example,490000
+C02212,Fairmont Distribution 2212,4000,CA,orders2212@customer2212.example,350000
+C02218,Fairmont Foods Inc 2218,4000,CA,orders2218@customer2218.example,400000
+C02221,Bayside Retail Group 2221,4000,CA,orders2221@customer2221.example,195000
+C02226,Bayside Trading 2226,4000,CA,orders2226@customer2226.example,125000
+C02227,Delta Hardware Co 2227,4000,IN,orders2227@customer2227.example,435000
+C02229,Bayside Retail Group 2229,4000,DE,orders2229@customer2229.example,225000
+C02233,Corelink Manufacturing 2233,4000,IN,orders2233@customer2233.example,245000
+C02236,Harbor Trading 2236,4000,IN,orders2236@customer2236.example,10000
+C02238,Ironpeak Manufacturing 2238,4000,DE,orders2238@customer2238.example,425000
+C02242,Corelink Manufacturing 2242,4000,US,orders2242@customer2242.example,165000
+C02250,Corelink Logistics 2250,4000,CA,orders2250@customer2250.example,435000
+C02252,Keystone Manufacturing 2252,4000,DE,orders2252@customer2252.example,95000
+C02254,Fairmont Distribution 2254,4000,US,orders2254@customer2254.example,10000
+C02258,Alpine Distribution 2258,4000,IN,orders2258@customer2258.example,385000
+C02262,Lakeside Logistics 2262,4000,CA,orders2262@customer2262.example,105000
+C02263,Everline Supply Co 2263,4000,IN,orders2263@customer2263.example,135000
+C02266,Lakeside Logistics 2266,4000,DE,orders2266@customer2266.example,235000
+C02267,Alpine Manufacturing 2267,4000,IN,orders2267@customer2267.example,215000
+C02269,Keystone Manufacturing 2269,4000,CA,orders2269@customer2269.example,130000
+C02272,Keystone Hardware Co 2272,4000,US,orders2272@customer2272.example,220000
+C02274,Juniper Hardware Co 2274,4000,CA,orders2274@customer2274.example,45000
+C02277,Lakeside Trading 2277,4000,GB,orders2277@customer2277.example,415000
+C02278,Bayside Supply Co 2278,4000,US,orders2278@customer2278.example,330000
+C02279,Keystone Foods Inc 2279,4000,GB,orders2279@customer2279.example,380000
+C02280,Juniper Manufacturing 2280,4000,CA,orders2280@customer2280.example,325000
+C02283,Corelink Supply Co 2283,4000,IN,orders2283@customer2283.example,330000
+C02284,Corelink Hardware Co 2284,4000,CA,orders2284@customer2284.example,55000
+C02288,Corelink Retail Group 2288,4000,US,orders2288@customer2288.example,405000
+C02289,Lakeside Manufacturing 2289,4000,GB,orders2289@customer2289.example,340000
+C02290,Delta Supply Co 2290,4000,DE,orders2290@customer2290.example,135000
+C02294,Alpine Retail Group 2294,4000,DE,orders2294@customer2294.example,170000
+C02302,Ironpeak Foods Inc 2302,4000,DE,orders2302@customer2302.example,90000
+C02304,Juniper Logistics 2304,4000,US,orders2304@customer2304.example,195000
+C02308,Ironpeak Logistics 2308,4000,CA,orders2308@customer2308.example,45000
+C02312,Keystone Distribution 2312,4000,IN,orders2312@customer2312.example,365000
+C02315,Lakeside Trading 2315,4000,CA,orders2315@customer2315.example,260000
+C02316,Keystone Supply Co 2316,4000,GB,orders2316@customer2316.example,235000
+C02319,Lakeside Hardware Co 2319,4000,IN,orders2319@customer2319.example,65000
+C02323,Bayside Supply Co 2323,4000,IN,orders2323@customer2323.example,90000
+C02328,Alpine Manufacturing 2328,4000,CA,orders2328@customer2328.example,240000
+C02330,Harbor Distribution 2330,4000,CA,orders2330@customer2330.example,305000
+C02339,Alpine Supply Co 2339,4000,DE,orders2339@customer2339.example,400000
+C02342,Corelink Foods Inc 2342,4000,DE,orders2342@customer2342.example,405000
+C02344,Ironpeak Foods Inc 2344,4000,DE,orders2344@customer2344.example,275000
+C02351,Fairmont Distribution 2351,4000,DE,orders2351@customer2351.example,255000
+C02353,Ironpeak Retail Group 2353,4000,IN,orders2353@customer2353.example,490000
+C02359,Everline Logistics 2359,4000,IN,orders2359@customer2359.example,190000
+C02361,Keystone Foods Inc 2361,4000,CA,orders2361@customer2361.example,200000
+C02362,Bayside Hardware Co 2362,4000,IN,orders2362@customer2362.example,140000
+C02377,Keystone Logistics 2377,4000,DE,orders2377@customer2377.example,415000
+C02387,Lakeside Manufacturing 2387,4000,DE,orders2387@customer2387.example,50000
+C02394,Alpine Retail Group 2394,4000,CA,orders2394@customer2394.example,370000
+C02396,Corelink Hardware Co 2396,4000,DE,orders2396@customer2396.example,335000
+C02404,Corelink Supply Co 2404,4000,CA,orders2404@customer2404.example,155000
+C02406,Ironpeak Logistics 2406,4000,CA,orders2406@customer2406.example,460000
+C02410,Ironpeak Manufacturing 2410,4000,US,orders2410@customer2410.example,260000
+C02412,Alpine Trading 2412,4000,CA,orders2412@customer2412.example,315000
+C02429,Harbor Manufacturing 2429,4000,DE,orders2429@customer2429.example,215000
+C02431,Juniper Manufacturing 2431,4000,DE,orders2431@customer2431.example,340000
+C02433,Delta Foods Inc 2433,4000,CA,orders2433@customer2433.example,160000
+C02434,Global Distribution 2434,4000,DE,orders2434@customer2434.example,345000
+C02435,Corelink Hardware Co 2435,4000,IN,orders2435@customer2435.example,175000
+C02436,Juniper Supply Co 2436,4000,IN,orders2436@customer2436.example,450000
+C02437,Keystone Retail Group 2437,4000,CA,orders2437@customer2437.example,395000
+C02438,Corelink Retail Group 2438,4000,CA,orders2438@customer2438.example,425000
+C02445,Ironpeak Supply Co 2445,4000,GB,orders2445@customer2445.example,320000
+C02450,Alpine Trading 2450,4000,DE,orders2450@customer2450.example,105000
+C02453,Delta Retail Group 2453,4000,CA,orders2453@customer2453.example,300000
+C02458,Ironpeak Trading 2458,4000,IN,orders2458@customer2458.example,155000
+C02459,Lakeside Retail Group 2459,4000,IN,orders2459@customer2459.example,235000
+C02466,Harbor Logistics 2466,4000,IN,orders2466@customer2466.example,25000
+C02473,Global Foods Inc 2473,4000,CA,orders2473@customer2473.example,335000
+C02474,Ironpeak Supply Co 2474,4000,US,orders2474@customer2474.example,165000
+C02476,Harbor Hardware Co 2476,4000,GB,orders2476@customer2476.example,380000
+C02477,Juniper Supply Co 2477,4000,DE,orders2477@customer2477.example,35000
+C02480,Corelink Distribution 2480,4000,CA,orders2480@customer2480.example,15000
+C02481,Corelink Manufacturing 2481,4000,GB,orders2481@customer2481.example,155000
+C02482,Bayside Manufacturing 2482,4000,DE,orders2482@customer2482.example,295000
+C02485,Harbor Logistics 2485,4000,GB,orders2485@customer2485.example,380000
+C02489,Ironpeak Hardware Co 2489,4000,US,orders2489@customer2489.example,435000
+C02492,Juniper Supply Co 2492,4000,IN,orders2492@customer2492.example,95000
+C02497,Lakeside Retail Group 2497,4000,US,orders2497@customer2497.example,460000
+C02501,Juniper Foods Inc 2501,4000,GB,orders2501@customer2501.example,35000
+C02506,Corelink Foods Inc 2506,4000,CA,orders2506@customer2506.example,250000
+C02513,Harbor Trading 2513,4000,US,orders2513@customer2513.example,95000
+C02519,Everline Distribution 2519,4000,DE,orders2519@customer2519.example,120000
+C02520,Bayside Supply Co 2520,4000,CA,orders2520@customer2520.example,50000
+C02522,Bayside Distribution 2522,4000,GB,orders2522@customer2522.example,355000
+C02525,Fairmont Manufacturing 2525,4000,US,orders2525@customer2525.example,205000
+C02529,Fairmont Supply Co 2529,4000,CA,orders2529@customer2529.example,450000
+C02535,Bayside Logistics 2535,4000,US,orders2535@customer2535.example,360000
+C02550,Ironpeak Distribution 2550,4000,CA,orders2550@customer2550.example,480000
+C02551,Ironpeak Distribution 2551,4000,CA,orders2551@customer2551.example,350000
+C02553,Alpine Distribution 2553,4000,DE,orders2553@customer2553.example,175000
+C02554,Delta Manufacturing 2554,4000,US,orders2554@customer2554.example,140000
+C02555,Lakeside Distribution 2555,4000,IN,orders2555@customer2555.example,480000
+C02556,Global Manufacturing 2556,4000,DE,orders2556@customer2556.example,345000
+C02561,Ironpeak Retail Group 2561,4000,CA,orders2561@customer2561.example,305000
+C02562,Keystone Retail Group 2562,4000,GB,orders2562@customer2562.example,420000
+C02567,Global Supply Co 2567,4000,DE,orders2567@customer2567.example,145000
+C02568,Delta Logistics 2568,4000,GB,orders2568@customer2568.example,380000
+C02572,Delta Hardware Co 2572,4000,GB,orders2572@customer2572.example,325000
+C02576,Delta Distribution 2576,4000,CA,orders2576@customer2576.example,330000
+C02577,Corelink Foods Inc 2577,4000,DE,orders2577@customer2577.example,300000
+C02589,Everline Hardware Co 2589,4000,CA,orders2589@customer2589.example,305000
+C02598,Bayside Foods Inc 2598,4000,CA,orders2598@customer2598.example,495000
+C02599,Global Logistics 2599,4000,GB,orders2599@customer2599.example,270000
+C02600,Harbor Supply Co 2600,4000,DE,orders2600@customer2600.example,50000
+C02601,Everline Distribution 2601,4000,GB,orders2601@customer2601.example,75000
+C02606,Bayside Hardware Co 2606,4000,US,orders2606@customer2606.example,90000
+C02611,Lakeside Distribution 2611,4000,IN,orders2611@customer2611.example,215000
+C02612,Harbor Supply Co 2612,4000,CA,orders2612@customer2612.example,390000
+C02615,Juniper Manufacturing 2615,4000,CA,orders2615@customer2615.example,275000
+C02621,Lakeside Manufacturing 2621,4000,US,orders2621@customer2621.example,380000
+C02622,Global Hardware Co 2622,4000,GB,orders2622@customer2622.example,260000
+C02626,Fairmont Manufacturing 2626,4000,IN,orders2626@customer2626.example,360000
+C02627,Fairmont Logistics 2627,4000,CA,orders2627@customer2627.example,95000
+C02629,Delta Trading 2629,4000,DE,orders2629@customer2629.example,200000
+C02630,Everline Manufacturing 2630,4000,CA,orders2630@customer2630.example,455000
+C02631,Delta Hardware Co 2631,4000,IN,orders2631@customer2631.example,320000
+C02641,Corelink Manufacturing 2641,4000,DE,orders2641@customer2641.example,465000
+C02643,Ironpeak Retail Group 2643,4000,IN,orders2643@customer2643.example,135000
+C02647,Harbor Hardware Co 2647,4000,US,orders2647@customer2647.example,10000
+C02655,Delta Trading 2655,4000,US,orders2655@customer2655.example,355000
+C02660,Alpine Trading 2660,4000,DE,orders2660@customer2660.example,200000
+C02663,Bayside Logistics 2663,4000,IN,orders2663@customer2663.example,320000
+C02664,Harbor Hardware Co 2664,4000,US,orders2664@customer2664.example,360000
+C02676,Everline Manufacturing 2676,4000,IN,orders2676@customer2676.example,370000
+C02685,Bayside Logistics 2685,4000,GB,orders2685@customer2685.example,380000
+C02691,Keystone Foods Inc 2691,4000,GB,orders2691@customer2691.example,270000
+C02693,Delta Supply Co 2693,4000,DE,orders2693@customer2693.example,310000
+C02698,Delta Trading 2698,4000,IN,orders2698@customer2698.example,200000
+C02725,Global Distribution 2725,4000,DE,orders2725@customer2725.example,465000
+C02727,Everline Supply Co 2727,4000,US,orders2727@customer2727.example,45000
+C02731,Fairmont Hardware Co 2731,4000,GB,orders2731@customer2731.example,390000
+C02734,Delta Supply Co 2734,4000,GB,orders2734@customer2734.example,455000
+C02739,Delta Retail Group 2739,4000,DE,orders2739@customer2739.example,295000
+C02755,Keystone Retail Group 2755,4000,GB,orders2755@customer2755.example,120000
+C02757,Juniper Distribution 2757,4000,DE,orders2757@customer2757.example,395000
+C02762,Global Hardware Co 2762,4000,DE,orders2762@customer2762.example,50000
+C02766,Keystone Manufacturing 2766,4000,DE,orders2766@customer2766.example,120000
+C02772,Ironpeak Manufacturing 2772,4000,GB,orders2772@customer2772.example,420000
+C02776,Corelink Retail Group 2776,4000,CA,orders2776@customer2776.example,385000
+C02777,Harbor Manufacturing 2777,4000,CA,orders2777@customer2777.example,265000
+C02778,Global Hardware Co 2778,4000,IN,orders2778@customer2778.example,325000
+C02782,Everline Distribution 2782,4000,US,orders2782@customer2782.example,210000
+C02783,Juniper Logistics 2783,4000,DE,orders2783@customer2783.example,450000
+C02788,Keystone Retail Group 2788,4000,GB,orders2788@customer2788.example,290000
+C02790,Keystone Foods Inc 2790,4000,CA,orders2790@customer2790.example,175000
+C02801,Lakeside Supply Co 2801,4000,CA,orders2801@customer2801.example,450000
+C02802,Global Supply Co 2802,4000,GB,orders2802@customer2802.example,300000
+C02808,Keystone Trading 2808,4000,GB,orders2808@customer2808.example,365000
+C02811,Bayside Foods Inc 2811,4000,DE,orders2811@customer2811.example,285000
+C02813,Global Distribution 2813,4000,US,orders2813@customer2813.example,210000
+C02817,Alpine Foods Inc 2817,4000,US,orders2817@customer2817.example,315000
+C02821,Fairmont Foods Inc 2821,4000,US,orders2821@customer2821.example,385000
+C02827,Alpine Logistics 2827,4000,US,orders2827@customer2827.example,155000
+C02831,Lakeside Foods Inc 2831,4000,IN,orders2831@customer2831.example,340000
+C02832,Bayside Foods Inc 2832,4000,US,orders2832@customer2832.example,420000
+C02833,Everline Foods Inc 2833,4000,DE,orders2833@customer2833.example,440000
+C02837,Ironpeak Hardware Co 2837,4000,CA,orders2837@customer2837.example,210000
+C02844,Alpine Distribution 2844,4000,GB,orders2844@customer2844.example,410000
+C02845,Ironpeak Retail Group 2845,4000,IN,orders2845@customer2845.example,135000
+C02847,Lakeside Supply Co 2847,4000,CA,orders2847@customer2847.example,335000
+C02849,Fairmont Trading 2849,4000,IN,orders2849@customer2849.example,360000
+C02851,Bayside Logistics 2851,4000,DE,orders2851@customer2851.example,115000
+C02857,Delta Hardware Co 2857,4000,CA,orders2857@customer2857.example,340000
+C02863,Keystone Distribution 2863,4000,CA,orders2863@customer2863.example,305000
+C02864,Corelink Manufacturing 2864,4000,GB,orders2864@customer2864.example,385000
+C02866,Global Distribution 2866,4000,GB,orders2866@customer2866.example,465000
+C02869,Juniper Trading 2869,4000,US,orders2869@customer2869.example,405000
+C02870,Bayside Hardware Co 2870,4000,IN,orders2870@customer2870.example,320000
+C02871,Ironpeak Hardware Co 2871,4000,DE,orders2871@customer2871.example,50000
+C02879,Corelink Supply Co 2879,4000,GB,orders2879@customer2879.example,265000
+C02882,Keystone Trading 2882,4000,DE,orders2882@customer2882.example,160000
+C02884,Juniper Hardware Co 2884,4000,US,orders2884@customer2884.example,135000
+C02885,Global Logistics 2885,4000,IN,orders2885@customer2885.example,445000
+C02889,Fairmont Foods Inc 2889,4000,IN,orders2889@customer2889.example,410000
+C02896,Alpine Distribution 2896,4000,US,orders2896@customer2896.example,125000
+C02904,Lakeside Trading 2904,4000,IN,orders2904@customer2904.example,115000
+C02905,Harbor Distribution 2905,4000,DE,orders2905@customer2905.example,155000
+C02913,Fairmont Manufacturing 2913,4000,DE,orders2913@customer2913.example,465000
+C02914,Everline Retail Group 2914,4000,GB,orders2914@customer2914.example,35000
+C02916,Juniper Foods Inc 2916,4000,CA,orders2916@customer2916.example,415000
+C02918,Fairmont Trading 2918,4000,GB,orders2918@customer2918.example,40000
+C02921,Ironpeak Retail Group 2921,4000,GB,orders2921@customer2921.example,105000
+C02930,Fairmont Manufacturing 2930,4000,CA,orders2930@customer2930.example,285000
+C02932,Juniper Foods Inc 2932,4000,IN,orders2932@customer2932.example,190000
+C02940,Everline Manufacturing 2940,4000,CA,orders2940@customer2940.example,390000
+C02941,Fairmont Hardware Co 2941,4000,DE,orders2941@customer2941.example,300000
+C02942,Everline Retail Group 2942,4000,IN,orders2942@customer2942.example,145000
+C02948,Corelink Trading 2948,4000,GB,orders2948@customer2948.example,335000
+C02949,Bayside Foods Inc 2949,4000,IN,orders2949@customer2949.example,390000
+C02959,Corelink Hardware Co 2959,4000,DE,orders2959@customer2959.example,205000
+C02962,Juniper Foods Inc 2962,4000,CA,orders2962@customer2962.example,185000
+C02964,Corelink Foods Inc 2964,4000,DE,orders2964@customer2964.example,320000
+C02966,Global Trading 2966,4000,CA,orders2966@customer2966.example,440000
+C02967,Harbor Hardware Co 2967,4000,US,orders2967@customer2967.example,480000
+C02978,Bayside Trading 2978,4000,CA,orders2978@customer2978.example,15000
+C02987,Harbor Manufacturing 2987,4000,US,orders2987@customer2987.example,65000
+C02990,Ironpeak Retail Group 2990,4000,DE,orders2990@customer2990.example,225000
+C02994,Corelink Logistics 2994,4000,DE,orders2994@customer2994.example,390000
+C03000,Corelink Supply Co 3000,4000,DE,orders3000@customer3000.example,55000
