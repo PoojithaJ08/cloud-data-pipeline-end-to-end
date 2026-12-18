@@ -1,0 +1,39 @@
+========================================================================
+END-TO-END PIPELINE RUN - customers / materials / sales_orders
+Stages: INGEST -> TRANSFORM/CLEANSE -> VALIDATE -> LOAD -> REPORT
+========================================================================
+
+[CUSTOMERS]
+  input rows:            3000
+  duplicates removed:    87
+  rows rejected:         100
+    - failed rule: mandatory fields (customer_id, name, sales_org): 42
+    - failed rule: email present and valid format: 58
+  clean rows written:    2813
+  reconciliation:        3000 input = 87 duplicates + 100 rejected + 2813 clean -> OK
+  partitions written (sales_org): 1000=679, 2000=742, 3000=668, 4000=724
+
+[MATERIALS]
+  input rows:            2000
+  duplicates removed:    60
+  rows rejected:         68
+    - failed rule: mandatory fields (material_id, plant, material_group): 29
+    - failed rule: unit_price must be a positive number: 40
+  clean rows written:    1872
+  reconciliation:        2000 input = 60 duplicates + 68 rejected + 1872 clean -> OK
+  partitions written (plant): 1000=475, 2000=462, 3000=464, 4000=471
+
+[SALES ORDERS]
+  input rows:            5000
+  duplicates removed:    0
+  rows rejected:         550
+    - failed rule: mandatory fields (order_id, customer_id, material_id): 50
+    - failed rule: quantity must be positive: 100
+    - failed rule: customer_id must exist in cleansed customers: 215
+    - failed rule: material_id must exist in cleansed materials: 243
+  clean rows written:    4450
+  reconciliation:        5000 input = 0 duplicates + 550 rejected + 4450 clean -> OK
+  partitions written (sales_org): 1000=1149, 2000=1096, 3000=1128, 4000=1077
+
+TOTAL: 10000 input rows -> 9135 clean rows written to partitioned output under benchmark/large_output
+Rejected rows are reported above per rule - in a live engagement they go back to the data owners in an error log for correction at source, never loaded silently.
